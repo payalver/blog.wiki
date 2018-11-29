@@ -1,3 +1,4 @@
+![](https://cdn.vajor.com/pub/media/catalog/product/cache/image/955x1434/e9c3970ab036de70892d86c6d221abfe/i/m/img_7373-copy.jpg)
 Designer tops are among the most popular wardrobe essentials purchased by women especially those in their teens and middle age. As a matter of fact, tops can be found in wide range of designs and styles to match professional to casual occasions. There have emerged numerous shopping portals that do offer variety of choices to make from and also are affordable on pricing. There are different items sold in the market that can match perfectly and complement personal style. 
 Six functional and versatile tops
 
